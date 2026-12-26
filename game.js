@@ -4,11 +4,11 @@
 */
 
 // ★ 改造点 1：游戏的数字范围。想让游戏简单一点，就把 MAX 改成 50。
-const MIN = 1;
-const MAX = 100;
+const MIN = 1.5;
+const MAX = 1.9;
 
 // ★ 改造点 2：一共可以猜几次。改大一点就更容易赢。
-const MAX_TRIES =10;
+const MAX_TRIES =10.5;
 
 // 下面这些是"游戏状态"，不用改
 let secret = 0;   // 电脑心里想的那个数字
