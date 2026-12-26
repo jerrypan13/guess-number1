@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数字猜猜看</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>数字猜猜看</h1>
+    <p class="tip">我心里想了一个 <b>1 到 100</b> 之间的整数，你有 <b><span id="tries">7</span></b> 次机会猜中它。</p>
+
+    <div class="board">
+      <input id="guessInput" type="number" inputmode="numeric" placeholder="输入一个数字" autocomplete="off">
+      <button id="guessBtn">猜！</button>
+    </div>
+
+    <p id="hint" class="hint">按下按钮或按回车键开始吧。</p>
+
+    <div class="status">
+      <span>还剩 <b id="left">7</b> 次</span>
+      <button id="restartBtn" class="ghost">重新开始</button>
+    </div>
+
+    <ul id="history" class="history"></ul>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
