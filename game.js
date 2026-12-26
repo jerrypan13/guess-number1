@@ -8,7 +8,7 @@ const MIN = 1;
 const MAX = 100;
 
 // ★ 改造点 2：一共可以猜几次。改大一点就更容易赢。
-const MAX_TRIES = 7;
+const MAX_TRIES =10;
 
 // 下面这些是"游戏状态"，不用改
 let secret = 0;   // 电脑心里想的那个数字
