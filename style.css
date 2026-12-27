@@ -3,14 +3,14 @@
    颜色写成 #号后面 6 位，可以在网上搜「颜色代码」挑喜欢的。
 */
 :root {
-  --bg: #f4f6fb;
-  --card: #df2121;
-  --main: #efef0b;
-  --main-dark: #0a21f0df;
+  --bg: #fff6ef;
+  --card: #ffffff;
+  --main: #ff7a18;
+  --main-dark: #e5660a;
   --text: #1f2333;
   --muted: #7a8091;
   --ok: #16a34a;
-  --bad: #bc10ab;
+  --bad: #e11d48;
 }
 
 * { box-sizing: border-box; }
@@ -21,7 +21,7 @@ body {
   display: grid;
   place-items: center;
   padding: 24px;
-  background: radial-gradient(circle at 20% 10%, #e8ecff, var(--bg) 60%);
+  background: radial-gradient(circle at 20% 10%, #ffe3c9, var(--bg) 60%);
   color: var(--text);
   font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
 }
