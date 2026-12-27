@@ -4,13 +4,13 @@
 */
 :root {
   --bg: #f4f6fb;
-  --card: #ffffff;
-  --main: #4f5bd5;
-  --main-dark: #3a45b0;
+  --card: #df2121;
+  --main: #efef0b;
+  --main-dark: #0a21f0df;
   --text: #1f2333;
   --muted: #7a8091;
   --ok: #16a34a;
-  --bad: #e11d48;
+  --bad: #bc10ab;
 }
 
 * { box-sizing: border-box; }
